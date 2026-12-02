@@ -5,5 +5,6 @@
 
 - `laborator_3` — aplicație Flutter Fitness V3 cu Cubit, date JSON și funcționalități interactive. Deschide folderul în Android Studio, configurează Flutter SDK și rulează `flutter pub get`, apoi `flutter run`.
 
-Pentru descărcare, folosește **Code → Download ZIP** sau clonează repository-ul.
+- `laborator_4` — aplicație Flutter Fitness V3 cu API HTTP și Clean Architecture. Deschide folderul în Android Studio, configurează Flutter SDK, apoi rulează `flutter pub get` și `flutter run`.
 
+Pentru descărcare, folosește **Code → Download ZIP** sau clonează repository-ul.
